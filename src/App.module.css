@@ -1,0 +1,90 @@
+.appWrapper {
+  min-height: 100vh;
+  background: #1e293b;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 550px;
+  background: #ffffff;
+  padding: 31px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.headerArea { text-align: center; margin-bottom: 25px; }
+.headerArea h1 { color: #0f172a; font-size: 26px; margin: 0; }
+.headerArea p { color: #64748b; font-size: 14px; }
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.label { font-size: 13px; font-weight: 600; color: #475569; }
+
+.inputField, .selectField {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #f8fafc;
+  transition: border 0.2s;
+}
+
+.primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #5c67f2;
+  color: white;
+  border: none;
+  height: 45px;
+  width: 100%;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  box-sizing: border-box;
+}
+
+.primary:hover {
+  background: #4a54d1;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(92, 103, 242, 0.2);
+}
+
+.primary::before { content: "+"; font-size: 20px; }
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cardContent { display: flex; flex-direction: column; gap: 4px; }
+.userName { font-size: 17px; font-weight: 700; color: #1e293b; }
+.userRole { font-size: 13px; color: #5c67f2; font-weight: 600; }
+.userWorkType { font-size: 11px; color: #94a3b8; text-transform: uppercase; }
+
+.danger {
+  background: transparent;
+  color: #ef4444;
+  border: 1px solid #fee2e2;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.danger:hover { background: #fef2f2; border-color: #ef4444; }
